@@ -14,7 +14,7 @@ The home page explains the problem, how LEMMA works and how it compares with fiv
 | Eight friends | A stress test: eight friends, $2,600, five hard needs, one plan in 81 fits everyone |
 | Real household | A household from the 2017 National Household Travel Survey, moderated by the trained policy |
 
-The first three are the prompts our peer reviewer sent for the CGN 6905 (Agentic AI for Civil Engineers) final presentation, University of Florida, Fall 2026.
+The first three are the prompts our peer reviewer sent for the final presentation of an agentic AI course, University of Florida, Fall 2026.
 
 Group members are LLM agents (Llama 3.3 70B on the prompts, Mistral 7B on the household) with private facts written for the demo. On the prompts LEMMA runs its tools with a scripted policy; the trained policy (Llama 3.1 8B, reinforcement learning) runs on the household.
 
